@@ -1,4 +1,6 @@
 # Links
 
-- 📝 Blog: [jakobthe.dev](https://JakobThe.Dev)
+
 - 🐛 Bugcrowd: [@JakobTheDev](https://bugcrowd.com/JakobTheDev)
+- 📝 Medium: [@JakobTheDev](https://medium.com/JakobTheDev)
+- 🧒 Website: [jakobthe.dev](https://JakobThe.Dev)
